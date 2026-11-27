@@ -1,0 +1,14 @@
+{
+  "name": "rgr-tls-radio-mesh",
+  "version": "1.0.0",
+  "description": "RGR (Extended Variant): TLS/SSL Handshake Simulation, Root CA X.509 Server, and 6-Node Fragmented Radio Mesh Network",
+  "main": "web_visualizer.js",
+  "scripts": {
+    "start": "node web_visualizer.js",
+    "demo": "node demo_rgr.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-forge": "^1.3.1"
+  }
+}
